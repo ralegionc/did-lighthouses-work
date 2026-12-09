@@ -1,0 +1,962 @@
+{
+  "events": [
+    {
+      "hazard": "Owers",
+      "T": 1788,
+      "strand_pre": 0,
+      "strand_post": 3,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Newarp",
+      "T": 1790,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Pladda",
+      "T": 1790,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Pentland Skerries",
+      "T": 1794,
+      "strand_pre": 0,
+      "strand_post": 2,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Mumbles",
+      "T": 1794,
+      "strand_pre": 2,
+      "strand_post": 0,
+      "strand_exp_post": 5.622641509433962,
+      "at_sea_pre": 1,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 3.198717948717949,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Goodwin Sands",
+      "T": 1795,
+      "strand_pre": 52,
+      "strand_post": 79,
+      "strand_exp_post": 146.41734417344173,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Long Sand",
+      "T": 1802,
+      "strand_pre": 4,
+      "strand_post": 28,
+      "strand_exp_post": 11.83578947368421,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Inchkeith",
+      "T": 1804,
+      "strand_pre": 0,
+      "strand_post": 4,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Kish Bank",
+      "T": 1811,
+      "strand_pre": 1,
+      "strand_post": 1,
+      "strand_exp_post": 1.6236766121270452,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Lundy",
+      "T": 1820,
+      "strand_pre": 2,
+      "strand_post": 2,
+      "strand_exp_post": 2.1321342096160496,
+      "at_sea_pre": 8,
+      "at_sea_post": 11,
+      "at_sea_exp_post": 9.297619047619047,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Bardsey",
+      "T": 1821,
+      "strand_pre": 2,
+      "strand_post": 3,
+      "strand_exp_post": 2.165562913907285,
+      "at_sea_pre": 2,
+      "at_sea_post": 5,
+      "at_sea_exp_post": 2.3651925820256774,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Coningbeg",
+      "T": 1824,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Maidens",
+      "T": 1829,
+      "strand_pre": 0,
+      "strand_post": 1,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Tory Island",
+      "T": 1832,
+      "strand_pre": 3,
+      "strand_post": 7,
+      "strand_exp_post": 5.214970615527374,
+      "at_sea_pre": 0,
+      "at_sea_post": 8,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Barra Head",
+      "T": 1833,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 2,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 3.6814404432132966,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Eagle Island",
+      "T": 1835,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Mouse",
+      "T": 1838,
+      "strand_pre": 6,
+      "strand_post": 15,
+      "strand_exp_post": 11.50332326283988,
+      "at_sea_pre": 0,
+      "at_sea_post": 4,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "South Bishop",
+      "T": 1839,
+      "strand_pre": 2,
+      "strand_post": 1,
+      "strand_exp_post": 3.61453488372093,
+      "at_sea_pre": 0,
+      "at_sea_post": 2,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Kentish Knock",
+      "T": 1840,
+      "strand_pre": 36,
+      "strand_post": 64,
+      "strand_exp_post": 61.40358620689655,
+      "at_sea_pre": 1,
+      "at_sea_post": 9,
+      "at_sea_exp_post": 1.6906636670416197,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Coquet Island",
+      "T": 1841,
+      "strand_pre": 6,
+      "strand_post": 4,
+      "strand_exp_post": 9.854739652870494,
+      "at_sea_pre": 1,
+      "at_sea_post": 6,
+      "at_sea_exp_post": 1.61211477151966,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Seven Stones",
+      "T": 1841,
+      "strand_pre": 7,
+      "strand_post": 7,
+      "strand_exp_post": 11.497196261682243,
+      "at_sea_pre": 2,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 3.22422954303932,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Covesea Skerries",
+      "T": 1846,
+      "strand_pre": 0,
+      "strand_post": 2,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Tongue",
+      "T": 1847,
+      "strand_pre": 1,
+      "strand_post": 11,
+      "strand_exp_post": 1.112410411165598,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Roancarrigmore",
+      "T": 1847,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Girdler",
+      "T": 1848,
+      "strand_pre": 1,
+      "strand_post": 17,
+      "strand_exp_post": 1.0565836298932385,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Sanda",
+      "T": 1850,
+      "strand_pre": 9,
+      "strand_post": 14,
+      "strand_exp_post": 8.757323568575233,
+      "at_sea_pre": 2,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 2.7036770007209805,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Rathlin O'Birne",
+      "T": 1856,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Out Skerries",
+      "T": 1858,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Godrevy",
+      "T": 1859,
+      "strand_pre": 4,
+      "strand_post": 7,
+      "strand_exp_post": 4.241655540720961,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Varne",
+      "T": 1860,
+      "strand_pre": 5,
+      "strand_post": 3,
+      "strand_exp_post": 5.260356013974381,
+      "at_sea_pre": 0,
+      "at_sea_post": 2,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "Monach Isles",
+      "T": 1864,
+      "strand_pre": 1,
+      "strand_post": 1,
+      "strand_exp_post": 1.099023240148198,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Bull Rock",
+      "T": 1864,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Calf Rock",
+      "T": 1866,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Charston Rock",
+      "T": 1868,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Royal Sovereign",
+      "T": 1875,
+      "strand_pre": 0,
+      "strand_post": 2,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "lightship"
+    },
+    {
+      "hazard": "St Tudwal's",
+      "T": 1877,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Muglins",
+      "T": 1880,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Fidra",
+      "T": 1885,
+      "strand_pre": 4,
+      "strand_post": 0,
+      "strand_exp_post": 0.8285665933322051,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Oxcars",
+      "T": 1886,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    },
+    {
+      "hazard": "Sule Skerry",
+      "T": 1895,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0,
+      "kind": "tower"
+    }
+  ],
+  "P1": {
+    "ratio": 0.9416023034803892,
+    "lo": 0.7713522456662957,
+    "hi": 1.1494293338754917,
+    "post": 278,
+    "pre": 148,
+    "expected_post": 295.24141877355754,
+    "verdict": "fail"
+  },
+  "C2": {
+    "pre_strandings": 148,
+    "verdict": "pass"
+  },
+  "C3": {
+    "ratio": 1.3371492517907793,
+    "lo": 1.0481015786783903,
+    "hi": 1.7059111043599318,
+    "post": 199,
+    "pre": 96,
+    "expected_post": 148.82407460011584,
+    "dropped": "Goodwin Sands",
+    "verdict": "fail"
+  },
+  "C4": {
+    "tower": {
+      "ratio": 1.1026586017624105,
+      "lo": 0.7132462172354322,
+      "hi": 1.7046792014591192,
+      "post": 48,
+      "pre": 35,
+      "expected_post": 43.5311527278527
+    },
+    "lightship": {
+      "ratio": 0.9137489845497093,
+      "lo": 0.7295233403370894,
+      "hi": 1.1444969072268847,
+      "post": 230,
+      "pre": 113,
+      "expected_post": 251.71026604570486
+    }
+  },
+  "P2": {
+    "irr": 0.3015485342305745,
+    "lo": 0.13566565179912843,
+    "hi": 0.6702619070540015,
+    "verdict": "pass"
+  },
+  "P3": {
+    "ratio": 2.0162992588530884,
+    "lo": 1.1982826681601222,
+    "hi": 3.3927409694523427,
+    "post": 56,
+    "pre": 19,
+    "expected_post": 27.77365500389755,
+    "verdict": "pass"
+  },
+  "C1": {
+    "ratio": 0.9421591241853133,
+    "lo": 0.7972990164454031,
+    "hi": 1.1133386558572553,
+    "post": 255,
+    "pre": 300,
+    "expected_post": 270.65491747001755,
+    "n_events": 42,
+    "verdict": "pass",
+    "at_sea": {
+      "ratio": 1.59692443508323,
+      "lo": 0.9919179831175107,
+      "hi": 2.5709460809964764,
+      "post": 36,
+      "pre": 32,
+      "expected_post": 22.5433334283746
+    }
+  },
+  "placebo_events": [
+    {
+      "hazard": "Manacles",
+      "T": 1780,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1790,
+      "strand_pre": 0,
+      "strand_post": 3,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1800,
+      "strand_pre": 2,
+      "strand_post": 13,
+      "strand_exp_post": 6.536880290205563,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1810,
+      "strand_pre": 7,
+      "strand_post": 11,
+      "strand_exp_post": 12.352090862157976,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1820,
+      "strand_pre": 14,
+      "strand_post": 4,
+      "strand_exp_post": 14.924939467312349,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1830,
+      "strand_pre": 5,
+      "strand_post": 10,
+      "strand_exp_post": 7.581423401688782,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1840,
+      "strand_pre": 9,
+      "strand_post": 17,
+      "strand_exp_post": 15.350896551724137,
+      "at_sea_pre": 1,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 1.6906636670416197
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1850,
+      "strand_pre": 16,
+      "strand_post": 12,
+      "strand_exp_post": 15.568575233022637,
+      "at_sea_pre": 0,
+      "at_sea_post": 2,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1860,
+      "strand_pre": 18,
+      "strand_post": 10,
+      "strand_exp_post": 18.93728165030777,
+      "at_sea_pre": 1,
+      "at_sea_post": 2,
+      "at_sea_exp_post": 1.597893432465923
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1870,
+      "strand_pre": 11,
+      "strand_post": 12,
+      "strand_exp_post": 10.196238348868176,
+      "at_sea_pre": 3,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 3.2347354138398914
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1880,
+      "strand_pre": 11,
+      "strand_post": 4,
+      "strand_exp_post": 4.070640514863622,
+      "at_sea_pre": 1,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.49281767955801103
+    },
+    {
+      "hazard": "Manacles",
+      "T": 1890,
+      "strand_pre": 9,
+      "strand_post": 2,
+      "strand_exp_post": 0.23366673760374548,
+      "at_sea_pre": 1,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.03194888178913738
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1780,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1790,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1800,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1810,
+      "strand_pre": 0,
+      "strand_post": 3,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1820,
+      "strand_pre": 1,
+      "strand_post": 4,
+      "strand_exp_post": 1.0660671048080248,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1830,
+      "strand_pre": 4,
+      "strand_post": 9,
+      "strand_exp_post": 6.065138721351025,
+      "at_sea_pre": 0,
+      "at_sea_post": 2,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1870,
+      "strand_pre": 28,
+      "strand_post": 15,
+      "strand_exp_post": 25.95406125166445,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1880,
+      "strand_pre": 29,
+      "strand_post": 5,
+      "strand_exp_post": 10.731688630095004,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Doom Bar",
+      "T": 1890,
+      "strand_pre": 15,
+      "strand_post": 0,
+      "strand_exp_post": 0.3894445626729091,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1780,
+      "strand_pre": 1,
+      "strand_post": 0,
+      "strand_exp_post": 1.8746928746928746,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1790,
+      "strand_pre": 0,
+      "strand_post": 1,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1800,
+      "strand_pre": 0,
+      "strand_post": 8,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1810,
+      "strand_pre": 5,
+      "strand_post": 17,
+      "strand_exp_post": 8.822922044398554,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1820,
+      "strand_pre": 18,
+      "strand_post": 9,
+      "strand_exp_post": 19.189207886544448,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1830,
+      "strand_pre": 19,
+      "strand_post": 9,
+      "strand_exp_post": 28.80940892641737,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1840,
+      "strand_pre": 9,
+      "strand_post": 17,
+      "strand_exp_post": 15.350896551724137,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1850,
+      "strand_pre": 11,
+      "strand_post": 17,
+      "strand_exp_post": 10.703395472703063,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Black Middens",
+      "T": 1890,
+      "strand_pre": 13,
+      "strand_post": 0,
+      "strand_exp_post": 0.3375186209831879,
+      "at_sea_pre": 0,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Brisons",
+      "T": 1840,
+      "strand_pre": 0,
+      "strand_post": 1,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Brisons",
+      "T": 1850,
+      "strand_pre": 1,
+      "strand_post": 1,
+      "strand_exp_post": 0.9730359520639148,
+      "at_sea_pre": 0,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Brisons",
+      "T": 1860,
+      "strand_pre": 0,
+      "strand_post": 3,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 0,
+      "at_sea_post": 2,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Brisons",
+      "T": 1870,
+      "strand_pre": 3,
+      "strand_post": 0,
+      "strand_exp_post": 2.780792276964048,
+      "at_sea_pre": 1,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 1.0782451379466305
+    },
+    {
+      "hazard": "Brisons",
+      "T": 1880,
+      "strand_pre": 3,
+      "strand_post": 0,
+      "strand_exp_post": 1.110174685871897,
+      "at_sea_pre": 2,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.9856353591160221
+    },
+    {
+      "hazard": "Brisons",
+      "T": 1890,
+      "strand_pre": 0,
+      "strand_post": 0,
+      "strand_exp_post": 0.0,
+      "at_sea_pre": 1,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.03194888178913738
+    },
+    {
+      "hazard": "Runnelstone",
+      "T": 1840,
+      "strand_pre": 4,
+      "strand_post": 6,
+      "strand_exp_post": 6.822620689655173,
+      "at_sea_pre": 1,
+      "at_sea_post": 1,
+      "at_sea_exp_post": 1.6906636670416197
+    },
+    {
+      "hazard": "Runnelstone",
+      "T": 1850,
+      "strand_pre": 6,
+      "strand_post": 12,
+      "strand_exp_post": 5.838215712383489,
+      "at_sea_pre": 0,
+      "at_sea_post": 5,
+      "at_sea_exp_post": 0.0
+    },
+    {
+      "hazard": "Runnelstone",
+      "T": 1860,
+      "strand_pre": 7,
+      "strand_post": 7,
+      "strand_exp_post": 7.364498419564132,
+      "at_sea_pre": 1,
+      "at_sea_post": 7,
+      "at_sea_exp_post": 1.597893432465923
+    },
+    {
+      "hazard": "Runnelstone",
+      "T": 1870,
+      "strand_pre": 9,
+      "strand_post": 4,
+      "strand_exp_post": 8.342376830892144,
+      "at_sea_pre": 6,
+      "at_sea_post": 6,
+      "at_sea_exp_post": 6.469470827679783
+    },
+    {
+      "hazard": "Runnelstone",
+      "T": 1880,
+      "strand_pre": 6,
+      "strand_post": 7,
+      "strand_exp_post": 2.220349371743794,
+      "at_sea_pre": 7,
+      "at_sea_post": 3,
+      "at_sea_exp_post": 3.4497237569060775
+    },
+    {
+      "hazard": "Runnelstone",
+      "T": 1890,
+      "strand_pre": 6,
+      "strand_post": 2,
+      "strand_exp_post": 0.15577782506916366,
+      "at_sea_pre": 6,
+      "at_sea_post": 0,
+      "at_sea_exp_post": 0.19169329073482427
+    }
+  ],
+  "P4": {
+    "coef": 0.002931825116880111,
+    "se": 0.07841731173703048,
+    "irr": 1.0029361271193504,
+    "lo": 0.8600488354948408,
+    "hi": 1.1695625103688612,
+    "p": 0.9701760608720097,
+    "stacks": 210,
+    "lightships_added": 8,
+    "merged_into_existing": [
+      "Royal Sovereign LV"
+    ],
+    "at_sea": {
+      "coef": -0.09743983955305122,
+      "se": 0.08662324161257356,
+      "irr": 0.9071569148796593,
+      "lo": 0.7655035754833234,
+      "hi": 1.0750226315982885,
+      "p": 0.2606443524634914
+    },
+    "verdict": "fail"
+  }
+}

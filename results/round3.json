@@ -1,0 +1,920 @@
+{
+  "R1": {
+    "irr": 0.8541042736844136,
+    "lo": 0.46364883358589504,
+    "hi": 1.573376351848051,
+    "p": 0.6128940791445112,
+    "hazards": 13,
+    "pre": 27,
+    "post": 30,
+    "fewer_after": 7,
+    "sign_p": 1.0,
+    "verdict": "fail"
+  },
+  "R2": {
+    "irr": 1.3439981281750615,
+    "lo": 0.42492027295572965,
+    "hi": 4.250987969986224,
+    "p": 0.6148018994582148,
+    "hazards": 13,
+    "pre": 23,
+    "post": 37,
+    "fewer_after": 6,
+    "sign_p": 1.0,
+    "verdict": "fail"
+  },
+  "K3": {
+    "pre_on": 27,
+    "verdict": "fail (underpowered)"
+  },
+  "K4": {
+    "min": {
+      "dropped": "Straw Island@1878",
+      "irr": 0.7823152284868446,
+      "lo": 0.44793902944594893,
+      "hi": 1.366295581520149,
+      "p": 0.38817121155536816,
+      "hazards": 12,
+      "pre": 27,
+      "post": 28,
+      "fewer_after": 7,
+      "sign_p": 0.7744140625
+    },
+    "max": {
+      "dropped": "Coningbeg / Saltees@1824",
+      "irr": 0.9576566609930697,
+      "lo": 0.4547335292679546,
+      "hi": 2.016799337011247,
+      "p": 0.9093478344218313,
+      "hazards": 12,
+      "pre": 20,
+      "post": 23,
+      "fewer_after": 6,
+      "sign_p": 1.0
+    },
+    "ci_crosses_when_dropped": [],
+    "verdict": "pass"
+  },
+  "R1_loo": {
+    "min": {
+      "dropped": "Straw Island@1878",
+      "irr": 0.7823152284868446,
+      "lo": 0.44793902944594893,
+      "hi": 1.366295581520149,
+      "p": 0.38817121155536816,
+      "hazards": 12,
+      "pre": 27,
+      "post": 28,
+      "fewer_after": 7,
+      "sign_p": 0.7744140625
+    },
+    "max": {
+      "dropped": "Coningbeg / Saltees@1824",
+      "irr": 0.9576566609930697,
+      "lo": 0.4547335292679546,
+      "hi": 2.016799337011247,
+      "p": 0.9093478344218313,
+      "hazards": 12,
+      "pre": 20,
+      "post": 23,
+      "fewer_after": 6,
+      "sign_p": 1.0
+    },
+    "ci_crosses_when_dropped": []
+  },
+  "R2_loo": {
+    "min": {
+      "dropped": "Tuskar Rock@1815",
+      "irr": 1.0484174383595855,
+      "lo": 0.3193503199144744,
+      "hi": 3.441922730344681,
+      "p": 0.937861510125973,
+      "hazards": 12,
+      "pre": 21,
+      "post": 26,
+      "fewer_after": 6,
+      "sign_p": 1.0
+    },
+    "max": {
+      "dropped": "Coningbeg / Saltees@1824",
+      "irr": 1.7358491832644662,
+      "lo": 0.6130082994606854,
+      "hi": 4.9153859575651,
+      "p": 0.29904340099777493,
+      "hazards": 12,
+      "pre": 18,
+      "post": 36,
+      "fewer_after": 5,
+      "sign_p": 0.7744140625
+    },
+    "ci_crosses_when_dropped": []
+  },
+  "K1": {
+    "irr": 1.0673086912448888,
+    "lo": 0.7335321638625713,
+    "hi": 1.5529623628341662,
+    "p": 0.7335218428423296,
+    "hazards": 111,
+    "pre": 233,
+    "post": 276,
+    "fewer_after": 49,
+    "sign_p": 0.25460512309379446,
+    "events": 157,
+    "verdict": "pass",
+    "off": {
+      "irr": 1.0106998229210147,
+      "lo": 0.7288394734178818,
+      "hi": 1.4015625790164674,
+      "p": 0.9491266168728174,
+      "hazards": 114,
+      "pre": 264,
+      "post": 278,
+      "fewer_after": 58,
+      "sign_p": 0.9254349612567242
+    }
+  },
+  "irish_counts": [
+    {
+      "hazard": "South Rock@1797",
+      "post": 0,
+      "n": 0,
+      "d": 674.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "South Rock@1797",
+      "post": 1,
+      "n": 0,
+      "d": 863.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Kish Bank@1811",
+      "post": 0,
+      "n": 2,
+      "d": 795.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Kish Bank@1811",
+      "post": 1,
+      "n": 4,
+      "d": 921.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Tuskar Rock@1815",
+      "post": 0,
+      "n": 4,
+      "d": 806.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Tuskar Rock@1815",
+      "post": 1,
+      "n": 2,
+      "d": 1032.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Coningbeg / Saltees@1824",
+      "post": 0,
+      "n": 7,
+      "d": 880.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Coningbeg / Saltees@1824",
+      "post": 1,
+      "n": 7,
+      "d": 1460.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Haulbowline (Carlingford)@1824",
+      "post": 0,
+      "n": 0,
+      "d": 880.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Haulbowline (Carlingford)@1824",
+      "post": 1,
+      "n": 0,
+      "d": 1460.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Skelligs@1826",
+      "post": 0,
+      "n": 0,
+      "d": 952.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Skelligs@1826",
+      "post": 1,
+      "n": 1,
+      "d": 1434.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Maidens@1829",
+      "post": 0,
+      "n": 0,
+      "d": 971.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Maidens@1829",
+      "post": 1,
+      "n": 0,
+      "d": 1508.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Tory Island@1832",
+      "post": 0,
+      "n": 5,
+      "d": 1033.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Tory Island@1832",
+      "post": 1,
+      "n": 7,
+      "d": 1632.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Eagle Island@1835",
+      "post": 0,
+      "n": 0,
+      "d": 1173.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Eagle Island@1835",
+      "post": 1,
+      "n": 1,
+      "d": 1692.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Slyne Head@1836",
+      "post": 0,
+      "n": 1,
+      "d": 1226.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Slyne Head@1836",
+      "post": 1,
+      "n": 3,
+      "d": 1779.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Roancarrigmore@1847",
+      "post": 0,
+      "n": 0,
+      "d": 1474.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Roancarrigmore@1847",
+      "post": 1,
+      "n": 0,
+      "d": 2405.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Fastnet@1854",
+      "post": 0,
+      "n": 0,
+      "d": 1973.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Fastnet@1854",
+      "post": 1,
+      "n": 1,
+      "d": 2025.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Beeves Rock@1855",
+      "post": 0,
+      "n": 0,
+      "d": 2014.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Beeves Rock@1855",
+      "post": 1,
+      "n": 0,
+      "d": 2072.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Rathlin O'Birne@1856",
+      "post": 0,
+      "n": 1,
+      "d": 2043.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Rathlin O'Birne@1856",
+      "post": 1,
+      "n": 0,
+      "d": 2028.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Rockabill@1860",
+      "post": 0,
+      "n": 0,
+      "d": 2247.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Rockabill@1860",
+      "post": 1,
+      "n": 0,
+      "d": 2063.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Bull Rock@1864",
+      "post": 0,
+      "n": 1,
+      "d": 2344.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Bull Rock@1864",
+      "post": 1,
+      "n": 0,
+      "d": 1913.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Calf Rock@1866",
+      "post": 0,
+      "n": 0,
+      "d": 2278.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Calf Rock@1866",
+      "post": 1,
+      "n": 0,
+      "d": 1931.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Inishtearaght / Blaskets@1870",
+      "post": 0,
+      "n": 3,
+      "d": 2025.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Inishtearaght / Blaskets@1870",
+      "post": 1,
+      "n": 2,
+      "d": 1672.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Ballagh Rocks@1875",
+      "post": 0,
+      "n": 0,
+      "d": 2020.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Ballagh Rocks@1875",
+      "post": 1,
+      "n": 0,
+      "d": 1504.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Straw Island@1878",
+      "post": 0,
+      "n": 0,
+      "d": 1880.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Straw Island@1878",
+      "post": 1,
+      "n": 2,
+      "d": 1509.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Muglins / Dalkey Island@1880",
+      "post": 0,
+      "n": 3,
+      "d": 1913.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "Muglins / Dalkey Island@1880",
+      "post": 1,
+      "n": 0,
+      "d": 1568.0,
+      "pos": "on"
+    },
+    {
+      "hazard": "South Rock@1797",
+      "post": 0,
+      "n": 0,
+      "d": 674.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "South Rock@1797",
+      "post": 1,
+      "n": 0,
+      "d": 863.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Kish Bank@1811",
+      "post": 0,
+      "n": 1,
+      "d": 795.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Kish Bank@1811",
+      "post": 1,
+      "n": 0,
+      "d": 921.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Tuskar Rock@1815",
+      "post": 0,
+      "n": 2,
+      "d": 806.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Tuskar Rock@1815",
+      "post": 1,
+      "n": 11,
+      "d": 1032.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Coningbeg / Saltees@1824",
+      "post": 0,
+      "n": 5,
+      "d": 880.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Coningbeg / Saltees@1824",
+      "post": 1,
+      "n": 1,
+      "d": 1460.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Haulbowline (Carlingford)@1824",
+      "post": 0,
+      "n": 0,
+      "d": 880.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Haulbowline (Carlingford)@1824",
+      "post": 1,
+      "n": 0,
+      "d": 1460.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Skelligs@1826",
+      "post": 0,
+      "n": 1,
+      "d": 952.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Skelligs@1826",
+      "post": 1,
+      "n": 1,
+      "d": 1434.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Maidens@1829",
+      "post": 0,
+      "n": 0,
+      "d": 971.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Maidens@1829",
+      "post": 1,
+      "n": 0,
+      "d": 1508.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Tory Island@1832",
+      "post": 0,
+      "n": 1,
+      "d": 1033.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Tory Island@1832",
+      "post": 1,
+      "n": 6,
+      "d": 1632.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Eagle Island@1835",
+      "post": 0,
+      "n": 1,
+      "d": 1173.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Eagle Island@1835",
+      "post": 1,
+      "n": 1,
+      "d": 1692.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Slyne Head@1836",
+      "post": 0,
+      "n": 3,
+      "d": 1226.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Slyne Head@1836",
+      "post": 1,
+      "n": 5,
+      "d": 1779.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Roancarrigmore@1847",
+      "post": 0,
+      "n": 0,
+      "d": 1474.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Roancarrigmore@1847",
+      "post": 1,
+      "n": 0,
+      "d": 2405.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Fastnet@1854",
+      "post": 0,
+      "n": 0,
+      "d": 1973.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Fastnet@1854",
+      "post": 1,
+      "n": 2,
+      "d": 2025.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Beeves Rock@1855",
+      "post": 0,
+      "n": 0,
+      "d": 2014.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Beeves Rock@1855",
+      "post": 1,
+      "n": 0,
+      "d": 2072.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Rathlin O'Birne@1856",
+      "post": 0,
+      "n": 0,
+      "d": 2043.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Rathlin O'Birne@1856",
+      "post": 1,
+      "n": 1,
+      "d": 2028.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Rockabill@1860",
+      "post": 0,
+      "n": 0,
+      "d": 2247.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Rockabill@1860",
+      "post": 1,
+      "n": 5,
+      "d": 2063.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Bull Rock@1864",
+      "post": 0,
+      "n": 2,
+      "d": 2344.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Bull Rock@1864",
+      "post": 1,
+      "n": 0,
+      "d": 1913.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Calf Rock@1866",
+      "post": 0,
+      "n": 0,
+      "d": 2278.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Calf Rock@1866",
+      "post": 1,
+      "n": 0,
+      "d": 1931.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Inishtearaght / Blaskets@1870",
+      "post": 0,
+      "n": 6,
+      "d": 2025.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Inishtearaght / Blaskets@1870",
+      "post": 1,
+      "n": 3,
+      "d": 1672.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Ballagh Rocks@1875",
+      "post": 0,
+      "n": 0,
+      "d": 2020.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Ballagh Rocks@1875",
+      "post": 1,
+      "n": 0,
+      "d": 1504.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Straw Island@1878",
+      "post": 0,
+      "n": 0,
+      "d": 1880.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Straw Island@1878",
+      "post": 1,
+      "n": 0,
+      "d": 1509.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Muglins / Dalkey Island@1880",
+      "post": 0,
+      "n": 1,
+      "d": 1913.0,
+      "pos": "off"
+    },
+    {
+      "hazard": "Muglins / Dalkey Island@1880",
+      "post": 1,
+      "n": 1,
+      "d": 1568.0,
+      "pos": "off"
+    }
+  ],
+  "R6": {
+    "all": {
+      "irr": 1.0296854234410513,
+      "lo": 0.5305391234496769,
+      "hi": 1.9984427620587064,
+      "p": 0.9310963966263014,
+      "hazards": 25,
+      "pre": 148,
+      "post": 278,
+      "fewer_after": 10,
+      "sign_p": 0.42435622215270996
+    },
+    "towers": {
+      "irr": 1.146520582685552,
+      "lo": 0.6076947760632335,
+      "hi": 2.163108024454758,
+      "p": 0.6729070047974195,
+      "hazards": 14,
+      "pre": 35,
+      "post": 48,
+      "fewer_after": 6,
+      "sign_p": 0.79052734375
+    },
+    "lightship_banks_no_light_word": {
+      "irr": 1.0009792185218171,
+      "lo": 0.4374077622652209,
+      "hi": 2.2906758460884666,
+      "p": 0.9981511501860861,
+      "hazards": 11,
+      "pre": 113,
+      "post": 230,
+      "fewer_after": 4,
+      "sign_p": 0.548828125
+    },
+    "at_sea_all": {
+      "irr": 1.9423913475363026,
+      "lo": 0.8055427663060462,
+      "hi": 4.683654679546186,
+      "p": 0.13928369816124264,
+      "hazards": 19,
+      "pre": 19,
+      "post": 56,
+      "fewer_after": 4,
+      "sign_p": 0.0192108154296875
+    },
+    "loo": {
+      "min": {
+        "dropped": "Girdler@1848",
+        "irr": 0.9453150192729683,
+        "lo": 0.525797274709519,
+        "hi": 1.6995532853545894,
+        "p": 0.8509523494116631,
+        "hazards": 24,
+        "pre": 147,
+        "post": 261,
+        "fewer_after": 10,
+        "sign_p": 0.5412561893463135
+      },
+      "max": {
+        "dropped": "Goodwin Sands@1795",
+        "irr": 1.3657522783989087,
+        "lo": 0.8204390938500179,
+        "hi": 2.273513414870009,
+        "p": 0.23059891168526847,
+        "hazards": 24,
+        "pre": 96,
+        "post": 199,
+        "fewer_after": 9,
+        "sign_p": 0.30745625495910645
+      },
+      "ci_crosses_when_dropped": []
+    }
+  },
+  "K2": {
+    "irr": 1.1368040049676331,
+    "lo": 0.9003316787079303,
+    "hi": 1.435385843098478,
+    "p": 0.28120729146801826,
+    "hazards": 96,
+    "pre": 867,
+    "post": 1165,
+    "fewer_after": 43,
+    "sign_p": 0.3583976321916263,
+    "events": 131,
+    "verdict": "pass"
+  },
+  "R3_counts": [
+    {
+      "season": "summer",
+      "mech": "at_sea",
+      "n": "1687"
+    },
+    {
+      "season": "summer",
+      "mech": "strand",
+      "n": "1539"
+    },
+    {
+      "season": "winter",
+      "mech": "at_sea",
+      "n": "4730"
+    },
+    {
+      "season": "winter",
+      "mech": "strand",
+      "n": "3867"
+    }
+  ],
+  "R3": {
+    "long": {
+      "coef": 0.16755815340874844,
+      "se": 0.14378780219858556,
+      "irr": 1.1824140495931414,
+      "lo": 0.8920207013316825,
+      "hi": 1.5673436531103455,
+      "p": 0.2438913106210081
+    },
+    "short": {
+      "coef": -0.643246336267044,
+      "se": 0.2406036225891708,
+      "irr": 0.5255834310074559,
+      "lo": 0.3279712140336575,
+      "hi": 0.8422627691990697,
+      "p": 0.007507120496020372
+    },
+    "long_vs_short": {
+      "irr": 2.2497171330661065,
+      "lo": 1.354536655883722,
+      "hi": 3.7365007117575226,
+      "p": 0.001734193619031576
+    },
+    "stacks": 206,
+    "verdict": "fail"
+  },
+  "R4": {
+    "strandings": {
+      "irr": 1.0155217988759404,
+      "lo": 0.8889889922569719,
+      "hi": 1.1600644473380857,
+      "p": 0.8205320580551816
+    },
+    "at_sea": {
+      "coef": 0.06434426317140414,
+      "se": 0.06623626672939381,
+      "irr": 1.0664594782940693,
+      "lo": 0.9366188844951092,
+      "hi": 1.214299474066602,
+      "p": 0.33133144056082797
+    },
+    "strand_vs_at_sea": {
+      "coef": -0.04894169521289033,
+      "se": 0.07970309121886351,
+      "irr": 0.9522366480350385,
+      "lo": 0.8145171836374034,
+      "hi": 1.1132418714749464,
+      "p": 0.5391821873247296
+    },
+    "stacks": 199,
+    "reporting_rises": false
+  },
+  "R5": {
+    "baseline": {
+      "coef": 0.005154289678346586,
+      "se": 0.0770979924450464,
+      "irr": 1.0051675958809088,
+      "lo": 0.864194192569898,
+      "hi": 1.1691375671068112,
+      "p": 0.9466981351875511
+    },
+    "with_lifeboat": {
+      "coef": 0.004944863201275916,
+      "se": 0.07699991412971123,
+      "irr": 1.0049571092139478,
+      "lo": 0.864179334625008,
+      "hi": 1.1686680656369728,
+      "p": 0.9487957897028549
+    },
+    "lifeboat_strand": {
+      "coef": 0.024936287219918404,
+      "se": 0.1208707588697126,
+      "irr": 1.0252497969286365,
+      "lo": 0.8089886431426874,
+      "hi": 1.2993224997805237,
+      "p": 0.8365523803017915
+    },
+    "change_pp": -0.021048666696099616,
+    "verdict": "pass"
+  },
+  "UKHO": {
+    "dated_1750_1913": 1218,
+    "within_2km_pre": 8,
+    "within_2km_post": 10,
+    "national_pre1850": 99
+  }
+}

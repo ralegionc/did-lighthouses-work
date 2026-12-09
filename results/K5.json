@@ -1,0 +1,22 @@
+{
+  "n": 200,
+  "agreement": 0.915,
+  "crosstab": {
+    "at_sea": {
+      "at_sea": 50,
+      "drop": 0,
+      "strand": 3
+    },
+    "drop": {
+      "at_sea": 9,
+      "drop": 4,
+      "strand": 1
+    },
+    "strand": {
+      "at_sea": 3,
+      "drop": 1,
+      "strand": 129
+    }
+  },
+  "verdict": "pass"
+}
