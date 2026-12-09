@@ -44,3 +44,9 @@
 * Held-out sample built (src/locate_heldout.py): Wikipedia entries never located in rounds 1-3, placed by gazetteer names in text; two year-blind audits (47/50, errors all generic one-word names, then excluded); 8,011 entries, 1,564 navigational groundings with a month; 61 in short-night months in treated windows.
 * PREREGISTRATION_ROUND4.md written before any round-4 split by period. sha256 prefix: 844d1c5b779efc53 (20:00 EST).
 * Round 4 results (src/round4.py): D1 long vs short 0.68 (0.18-2.54) fail; D2 short nights 1.12 (0.34-3.69) fail; D3 long nights 0.76 (0.46-1.24) fail; G1 driven 0.50 pass; G2 at sea 0.63 pass; G3 placebo pass; G4 380 treated groundings pass. Secondary: pooled short 0.65 (0.45-0.94, mostly round-3 weight); focal >=30 m 0.92 vs <30 m 0.57 (wrong way for daymark). Round 3 summer drop did not replicate.
+
+## 2026-12-09: presentation
+
+* README rewritten to lead with the answer; round-by-round tables moved to ROUNDS.md.
+* New src/story.py: animated map (figures/hero_lighting.gif), four-round summary, landmark figure (real Tuskar entries), social preview.
+* src/figures.py restyled to the same palette, with % change axes and plain labels. No numbers changed.
