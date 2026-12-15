@@ -138,6 +138,7 @@ the landmark finding above.
 ## Run it yourself
 
 ```
+pip install -r requirements.txt
 python src/fetch_wp_wrecks.py      # ~5 min
 python src/parse_wp_wrecks.py
 python src/fetch_link_coords.py    # ~45 min, serial Wikipedia API
