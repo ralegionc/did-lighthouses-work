@@ -1,170 +1,94 @@
-# Did Lighthouses Work?
+# Did lighthouses work?
 
-Between 1765 and 1898 more than two hundred lighthouses were lit for the
-first time around Britain and Ireland. Did ships stop running aground near
-them?
+It sounds like a silly question. Of course they did. But has anyone checked?
 
-<p align="center"><img src="figures/hero_lighting.gif" width="520" alt="Map of Britain and Ireland, 1765 to 1898: lights switch on in gold, each year's strandings flicker in red"></p>
+Between 1765 and 1898, hundreds of lighthouses were lit for the first time around Britain and Ireland. Newspapers reported shipwrecks through all those years. So you can look at each place before and after its light came on and count the wrecks.
 
-## The answer
+I did that with nearly 43,000 shipwrecks. **I couldn't find a drop.** Ships kept running aground near the new lights about as often as before. What did change was how people *wrote* about wrecks, and that nearly fooled me.
 
-1. **Strandings did not fall.** Near a newly lit light, on the rock it
-   marked, and in Ireland's own independent records, wrecks went on at
-   about the rate the trend predicted.
-2. **Reporting changed instead.** Once a hazard had a light, ships lost at
-   sea nearby were described as lost "off" it, about twice as often.
-3. **One promising exception did not survive.** A drop in summer
-   groundings in round 3 vanished when it was retested on 8,011 wrecks no
-   earlier round had used.
+![Lighthouses being lit around Britain and Ireland over time](figures/hero_lighting.gif)
 
-Each round's tests were written down, and the file's hash logged, before
-its results were estimated. Tests added afterwards are marked as
-exploratory.
+## Collecting the data
 
-![Four rounds, one answer](figures/summary.png)
+**The wrecks.** Wikipedia has pages listing shipwrecks month by month, mostly taken from old newspapers. I downloaded 1,028 pages with 194,839 entries. A typical one says a ship was "driven ashore at Deal" or "foundered off Lundy".
 
-## Contents
+A computer needs two facts from a sentence like that:
 
-* [What was done](#what-was-done)
-* [The light became a landmark](#the-light-became-a-landmark)
-* [Four rounds](#four-rounds)
-* [What the data are](#what-the-data-are)
-* [What this cannot show](#what-this-cannot-show)
-* [Run it yourself](#run-it-yourself)
-* Full results, every test and verdict: [ROUNDS.md](ROUNDS.md)
+- **Where?** I took the first place name with a link and looked up its coordinates.
+- **What happened?** I searched for key words. "Ashore", "aground" and "struck" mean the ship hit land. "Foundered", "capsized" and "collision" mean it was lost out at sea.
 
-## What was done
+That put 42,874 wrecks on the map.
 
-Wikipedia's "List of shipwrecks in ..." pages hold 194,839 entries for
-1750-1914, mostly drawn from Lloyd's List and The Times. Each entry says
-where a ship was lost and how: "driven ashore at Deal", "struck the Tuskar
-Rock", "foundered off Lundy". This project places 42,874 of them on the
-coasts of Britain, Ireland, Man and the Channel Islands, and lines them up
-with the year each of 318 light stations was first lit.
+**The lights.** An online directory lists when each lighthouse was first lit. That gave me 318 places with a light and a date.
 
-The core comparison is simple. A light shows where the coast is, so it
-should cut **strandings** (running aground) but not **losses at sea**
-(foundering, collisions, fire). If both move together, the cause is more
-likely traffic or record-keeping than the light. Each newly lit place is
-compared with places that were not yet lit, over the 15 years either side.
+## Making a fair comparison
 
-## The light became a landmark
+The obvious thing is to count wrecks before and after each light. But that goes wrong. Shipping grew enormously in the 1800s, and so did the number of newspapers. More ships and more reporting mean more recorded wrecks, light or no light.
 
-The first round's check on famous rock towers failed in an odd way: after
-lighting, the rocks were named in *more* wreck reports, not fewer. Reading
-the entries showed why.
+So I used two comparisons at once:
 
-![The light became a landmark](figures/landmark.png)
+1. **Compare with places that didn't have a light yet.** If wrecks rise everywhere, that isn't the light's doing.
+2. **Compare two kinds of wreck.** A light shows you where the land is. It should stop ships *running aground*, but it can't stop them *sinking in a storm*. If both change together, something else is going on.
 
-Before a light, a rock appears in the lists almost only when a ship hits
-it. After, the tower becomes the reference point reporters use for any loss
-nearby. Counting every mention of a rock makes it look more dangerous once
-it is lit. This artefact is the one result that held up in every round.
+This approach is called **difference-in-differences**. You don't ask "did it change?", you ask "did it change *more than it should have anyway*?"
 
-## Four rounds
+I also wrote down what I would test before looking at any results, and saved a fingerprint (a **hash**) of that plan, so I couldn't quietly edit it later.
 
-| Round | Question | Answer |
-|---|---|---|
-| 1 | Did strandings fall within 10 km of a new light, compared with losses at sea? | No: +1% (95% CI -14% to +17%). Flat before and after. |
-| 2 | Did lights clear the 40 rocks and sandbanks they marked? | No: -6% (-23% to +15%). Losses "off" the hazard doubled. |
-| 3 | Does Ireland's own wreck inventory agree? Are lifeboats or darkness the story? | Ireland agrees but is thin: -15% (-54% to +57%). Lifeboats no. Summer groundings fell 47%. |
-| 4 | Does that summer drop hold on wrecks no earlier round used? | No: +12% (-66% to +269%). |
+## What I found
 
-<details>
-<summary>Round 1 figures: around each light</summary>
+**Around new lights, nothing changed.** Within 10 km of a new light, the number of ships running aground went up by 1% compared with other places. The real answer could be anywhere from a 14% drop to a 17% rise, so I can rule out a big effect but not a small one.
 
-![Nothing changed when the light came on](figures/event_study.png)
+**Then my own check went wrong.** Some lights were built on notorious rocks, like the Tuskar Rock off Ireland, and there the effect should be obvious. Instead, the rocks were mentioned in *more* wreck reports after they were lit.
 
-![Distance and season](figures/rings_seasons.png)
+I read the entries to find out why, and the answer is lovely. Before a light, nobody mentions a rock unless a ship hits it. After a light goes up, it becomes a landmark. A ship that sinks somewhere nearby is now "foundered off the Tuskar Rock". The reports changed, not the danger.
 
-![Rock towers](figures/rock_lights.png)
+![Before the light, rocks are named when ships hit them. After, they're named as landmarks](figures/landmark.png)
 
-</details>
+If I'd just counted mentions, I would have announced that lighthouses *cause* shipwrecks.
 
-<details>
-<summary>Round 2 figure: the hazards themselves</summary>
+**One result looked exciting, so I tried to break it.** In my third round, ships running aground in *summer* fell by 47%. That could be a real effect. But I had looked at many things by then, and if you look at enough things, something will look exciting by chance.
 
-![Round 2](figures/round2_hazards.png)
+So I found 8,011 wrecks I hadn't used before and tested only that one idea on them. The drop was gone.
 
-</details>
+## So lighthouses were useless?
 
-<details>
-<summary>Round 3 figure: Ireland, lifeboats and darkness</summary>
+No, and please don't take that away from this. Here's what could be hiding an effect:
 
-![Round 3](figures/round3.png)
+- **About 63% of the ships that ran aground were driven there by storms.** If the wind is pushing you onto the rocks, seeing them doesn't help.
+- **Ships may have used the lights to take more risks,** such as sailing closer to shore or at night. If so, the light helped, but in time saved and not in fewer wrecks.
+- **The records are blurry.** A wreck is placed at the nearest named town, which can be kilometres away. A light that saved ships from one single ledge could slip through.
 
-</details>
+What I can say is that if lighthouses cut wrecks by a large amount, it should show up in these records, and it doesn't.
 
-<details>
-<summary>Round 4 figure: the held-out retest</summary>
+## Try it yourself
 
-![Round 4](figures/round4.png)
-
-</details>
-
-Every test, rule and verdict is in [ROUNDS.md](ROUNDS.md). By the
-pre-registered rules round 1's verdicts are formally void, because its
-known-answer check (the rock towers) failed; that failure is what led to
-the landmark finding above.
-
-## What the data are
-
-| What | Source | Notes |
-|---|---|---|
-| Wrecks | Wikipedia "List of shipwrecks in ..." pages, 1750-1914 (1,028 pages) | 194,839 entries; 42,874 placed on the coasts of Britain, Ireland, Man and the Channel Islands |
-| Wreck place | first linked place in the loss sentence with Wikipedia coordinates | ships, counties, rivers, estuaries and big islands skipped; within 10 km of the coast. Round 4 adds 8,011 placed from plain-text names |
-| Loss type | regex on the loss sentence | strand: ashore, aground, struck, wrecked on; at sea: foundered, sank, capsized, collision, fire |
-| Lights | Russ Rowlett's Lighthouse Directory | first-lit = "station established" year, else tower year; coordinates from map links or Wikidata by ARLHS number; lights within 2 km merged |
-| Second source | Ireland's Wreck Inventory (National Monuments Service, CC BY 4.0) | 13,035 records; used for location checks and round 3 |
-| Lifeboats | Wikipedia station pages | opening years, round 3 control |
-| Coast | Natural Earth 1:10m | |
-
-## What this cannot show
-
-* The lists are only as complete as the newspapers and editors behind them.
-  Coverage grows over time and is thin before 1800 and after 1880.
-* A wreck's place is the nearest named town or headland, often where it was
-  reported from. That blurs anything finer than a few kilometres, so a light
-  that saved ships on one ledge could be missed.
-* About 63% of strandings are ships driven ashore by gales, which no light
-  can prevent. Navigational groundings alone show no change either, but
-  they are fewer and the intervals wider.
-* First-lit years are station years where Rowlett gives them and tower
-  years otherwise. Only nine lightship stations could be dated and placed.
-  Isle of Man lights are missing.
-* Hand labels for the loss-type check and the rock-name exclusions were
-  written by Claude, reading each entry, and are in `data/labels/`.
-
-## Run it yourself
-
-```
+```bash
+git clone https://github.com/ralegionc/did-lighthouses-work
+cd did-lighthouses-work
 pip install -r requirements.txt
-python src/fetch_wp_wrecks.py      # ~5 min
-python src/parse_wp_wrecks.py
-python src/fetch_link_coords.py    # ~45 min, serial Wikipedia API
-python src/locate_wrecks.py
-python src/lights_rowlett.py
-python src/lights_coords.py
-python src/check_locations.py      # K3
-python src/check_labels.py score   # K5
-python src/analysis.py             # round 1 (~15 min with K4)
-python src/exploratory.py
-python src/round2.py
-python src/round2_exploratory.py
-python src/fetch_lifeboats.py      # round 3 control
-python src/round3_geo.py           # placebo hazard positions
-python src/round3.py               # (~5 min)
-python src/round3_exploratory.py
-python src/locate_heldout.py       # round 4 held-out wrecks
-python src/round4.py
-python src/figures.py              # round figures
-python src/story.py                # map animation, summary, landmark, social preview
 python -m pytest tests
 ```
 
-Data: Wikipedia text is CC BY-SA 4.0; Rowlett's directory is used for dates
-and coordinates only; Ireland's Wreck Inventory is CC BY 4.0; Natural Earth is
-public domain. Round 3 also read Canmore (Historic Environment Scotland, Open
-Government Licence) and the EMODnet Human Activities wreck layers (UK
-Hydrographic Office subset), which are used only for counts quoted in
-[ROUNDS.md](ROUNDS.md).
+That runs the checks. To rebuild everything from Wikipedia, follow the steps in the [technical write-up](docs/TECHNICAL.md). Plan for about an hour and a half, mostly waiting politely between downloads.
+
+## What it can't tell you
+
+- **The lists are only as good as the newspapers behind them.** They're thin before 1800 and after 1880.
+- **Some lights are missing,** such as those on the Isle of Man and most lightships.
+- **An AI model helped with some labels.** It read entries by hand to check my key word rules. Those labels are in `data/labels/`, so you can check them.
+
+## Finding your way around the code
+
+| File | What it does |
+|---|---|
+| `src/parse_wp_wrecks.py` | Reads the wreck lists |
+| `src/locate_wrecks.py` | Puts wrecks on the map |
+| `src/lights_rowlett.py` | Gets the lighthouse dates |
+| `src/analysis.py` | The first round: the before-and-after comparison |
+| `src/round2.py`, `src/round3.py`, `src/round4.py` | The rocks, the extra checks and the final retest |
+
+Start with `parse_wp_wrecks.py`. Turning messy sentences into data is a big part of projects like this one.
+
+## Want the details?
+
+The [technical write-up](docs/TECHNICAL.md) explains the data and method in full, and [ROUNDS.md](ROUNDS.md) lists every test from all four rounds.
